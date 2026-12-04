@@ -1,0 +1,101 @@
+Episode,Score,Steps,Survival,Reason,Performance
+1,32,476,476,no_safe_move,Above Baseline
+2,45,700,700,no_safe_move,Above Baseline
+3,37,535,535,no_safe_move,Above Baseline
+4,35,527,527,no_safe_move,Above Baseline
+5,36,459,459,no_safe_move,Above Baseline
+6,15,182,182,no_safe_move,Below or Equal Baseline
+7,29,480,480,no_safe_move,Below or Equal Baseline
+8,33,452,452,no_safe_move,Above Baseline
+9,22,352,352,no_safe_move,Below or Equal Baseline
+10,40,705,705,no_safe_move,Above Baseline
+11,40,587,587,no_safe_move,Above Baseline
+12,32,528,528,no_safe_move,Above Baseline
+13,28,444,444,no_safe_move,Below or Equal Baseline
+14,30,407,407,no_safe_move,Below or Equal Baseline
+15,27,413,413,no_safe_move,Below or Equal Baseline
+16,31,456,456,no_safe_move,Above Baseline
+17,32,496,496,no_safe_move,Above Baseline
+18,32,489,489,no_safe_move,Above Baseline
+19,40,611,611,no_safe_move,Above Baseline
+20,43,710,710,no_safe_move,Above Baseline
+21,29,440,440,no_safe_move,Below or Equal Baseline
+22,49,748,748,no_safe_move,Above Baseline
+23,17,232,232,no_safe_move,Below or Equal Baseline
+24,48,739,739,no_safe_move,Above Baseline
+25,34,458,458,no_safe_move,Above Baseline
+26,44,702,702,no_safe_move,Above Baseline
+27,28,387,387,no_safe_move,Below or Equal Baseline
+28,29,430,430,no_safe_move,Below or Equal Baseline
+29,34,503,503,no_safe_move,Above Baseline
+30,29,384,384,no_safe_move,Below or Equal Baseline
+31,33,532,532,no_safe_move,Above Baseline
+32,22,323,323,no_safe_move,Below or Equal Baseline
+33,36,556,556,no_safe_move,Above Baseline
+34,28,392,392,no_safe_move,Below or Equal Baseline
+35,43,725,725,no_safe_move,Above Baseline
+36,50,743,743,no_safe_move,Above Baseline
+37,28,386,386,no_safe_move,Below or Equal Baseline
+38,42,773,773,no_safe_move,Above Baseline
+39,20,252,252,no_safe_move,Below or Equal Baseline
+40,22,302,302,no_safe_move,Below or Equal Baseline
+41,28,380,380,no_safe_move,Below or Equal Baseline
+42,25,365,365,no_safe_move,Below or Equal Baseline
+43,19,298,298,no_safe_move,Below or Equal Baseline
+44,39,619,619,no_safe_move,Above Baseline
+45,44,633,633,no_safe_move,Above Baseline
+46,34,508,508,no_safe_move,Above Baseline
+47,18,257,257,no_safe_move,Below or Equal Baseline
+48,26,365,365,no_safe_move,Below or Equal Baseline
+49,28,390,390,no_safe_move,Below or Equal Baseline
+50,24,325,325,no_safe_move,Below or Equal Baseline
+51,41,586,586,no_safe_move,Above Baseline
+52,25,335,335,no_safe_move,Below or Equal Baseline
+53,49,777,777,no_safe_move,Above Baseline
+54,18,213,213,no_safe_move,Below or Equal Baseline
+55,24,410,410,no_safe_move,Below or Equal Baseline
+56,24,335,335,no_safe_move,Below or Equal Baseline
+57,11,158,158,no_safe_move,Below or Equal Baseline
+58,44,592,592,no_safe_move,Above Baseline
+59,29,370,370,no_safe_move,Below or Equal Baseline
+60,30,439,439,no_safe_move,Below or Equal Baseline
+61,19,285,285,no_safe_move,Below or Equal Baseline
+62,39,563,563,no_safe_move,Above Baseline
+63,29,384,384,no_safe_move,Below or Equal Baseline
+64,13,214,214,no_safe_move,Below or Equal Baseline
+65,16,217,217,no_safe_move,Below or Equal Baseline
+66,51,759,759,no_safe_move,Above Baseline
+67,29,455,455,no_safe_move,Below or Equal Baseline
+68,23,319,319,no_safe_move,Below or Equal Baseline
+69,22,233,233,no_safe_move,Below or Equal Baseline
+70,40,544,544,no_safe_move,Above Baseline
+71,19,247,247,no_safe_move,Below or Equal Baseline
+72,23,329,329,no_safe_move,Below or Equal Baseline
+73,18,237,237,no_safe_move,Below or Equal Baseline
+74,20,250,250,no_safe_move,Below or Equal Baseline
+75,35,487,487,no_safe_move,Above Baseline
+76,26,405,405,no_safe_move,Below or Equal Baseline
+77,22,322,322,no_safe_move,Below or Equal Baseline
+78,48,796,796,no_safe_move,Above Baseline
+79,25,389,389,no_safe_move,Below or Equal Baseline
+80,16,196,196,no_safe_move,Below or Equal Baseline
+81,39,547,547,no_safe_move,Above Baseline
+82,10,106,106,no_safe_move,Below or Equal Baseline
+83,18,302,302,no_safe_move,Below or Equal Baseline
+84,25,376,376,no_safe_move,Below or Equal Baseline
+85,62,955,955,no_safe_move,Above Baseline
+86,21,337,337,no_safe_move,Below or Equal Baseline
+87,47,594,594,no_safe_move,Above Baseline
+88,49,765,765,no_safe_move,Above Baseline
+89,19,242,242,no_safe_move,Below or Equal Baseline
+90,12,136,136,no_safe_move,Below or Equal Baseline
+91,18,214,214,no_safe_move,Below or Equal Baseline
+92,25,330,330,no_safe_move,Below or Equal Baseline
+93,21,234,234,no_safe_move,Below or Equal Baseline
+94,27,384,384,no_safe_move,Below or Equal Baseline
+95,47,758,758,no_safe_move,Above Baseline
+96,22,302,302,no_safe_move,Below or Equal Baseline
+97,29,438,438,no_safe_move,Below or Equal Baseline
+98,28,419,419,no_safe_move,Below or Equal Baseline
+99,28,385,385,no_safe_move,Below or Equal Baseline
+100,29,455,455,no_safe_move,Below or Equal Baseline
